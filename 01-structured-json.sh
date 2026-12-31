@@ -5,7 +5,7 @@ set -euo pipefail
 API_KEY="$(tr -d '[:space:]' < ./GEMINI_API)"
 MODEL="gemini-2.5-flash"
 ENDPOINT="https://generativelanguage.googleapis.com/v1beta/models/${MODEL}:generateContent"
-PDF_FILE="./student-assignment.pdf"
+PDF_FILE="./25MDSE27CS6017.pdf"
 
 # Create a temporary file for the JSON payload (avoids ARG_MAX limits for large PDFs)
 TMP_PAYLOAD="$(mktemp)"
