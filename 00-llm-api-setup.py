@@ -35,7 +35,7 @@ def main() -> None:
 
     data = response.json()
     text = data["candidates"][0]["content"]["parts"][0]["text"]
-    print(text)
+    print(data)
 
 
 if __name__ == "__main__":
