@@ -1,0 +1,23 @@
+# API keys (NEVER commit)
+GEMINI_API
+MOONDREAM_API
+.env
+
+# Python virtual environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Runtime generated artifacts (SQLite DB, CrewAI memory, Flow plots)
+campus_vehicles.db
+.campus_memory/
+.campus_memory_08/
+campus_gate_flow.html
+temp.txt
+
+# Local-only workshop/reference PDFs
+25MDSE27CS6017.pdf
+model.pdf
+Introduction to Agentic AI - Concepts.pdf
